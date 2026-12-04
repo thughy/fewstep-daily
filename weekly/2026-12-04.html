@@ -1,0 +1,789 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>少步蒸馏 · 本周认知变化 2026-12-04</title>
+<style>
+:root{--fg:#1f2328;--muted:#59636e;--bg:#fff;--side:#f6f8fa;--line:#d1d9e0;--acc:#0b57d0;--l1:#fff8e6;--l1b:#f0c36d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--fg);background:var(--bg);font:15.5px/1.75 "Noto Sans CJK SC","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc);text-decoration:none} a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;background:#24292f;color:#fff;padding:8px 20px;display:flex;gap:18px;align-items:center;font-size:14px}
+.top a{color:#fff;opacity:.9} .top .brand{font-weight:700;opacity:1}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1400px;margin:0 auto}
+nav.toc{position:sticky;top:40px;align-self:start;height:calc(100vh - 40px);overflow:auto;background:var(--side);border-right:1px solid var(--line);padding:14px 10px 40px 14px;font-size:13.5px;line-height:1.5}
+nav.toc .tt{font-weight:700;color:var(--muted);margin:2px 0 8px}
+nav.toc ul{list-style:none;margin:0;padding-left:10px} nav.toc>div>ul{padding-left:0}
+nav.toc li{margin:3px 0} nav.toc a{color:#333;display:block;padding:1px 4px;border-radius:4px}
+nav.toc a:hover,nav.toc a.on{background:#dde7f7;text-decoration:none}
+main{padding:22px 40px 80px;min-width:0}
+h1{font-size:26px;margin:.2em 0 .6em;border-bottom:2px solid var(--line);padding-bottom:.3em}
+h2{font-size:21px;margin:1.8em 0 .6em;border-bottom:1px solid var(--line);padding-bottom:.25em}
+h3{font-size:17.5px;margin:1.4em 0 .5em}
+h4{font-size:15.5px}
+blockquote{margin:0 0 1em;padding:8px 16px;border-left:4px solid #8c959f;background:#f6f8fa;color:#3d444d;font-size:14px}
+blockquote p{margin:.3em 0}
+code{font-family:"JetBrains Mono","DejaVu Sans Mono",Menlo,Consolas,monospace;font-size:.88em;background:#eff1f3;padding:.1em .35em;border-radius:4px}
+pre{background:#f6f8fa;border:1px solid var(--line);border-radius:6px;padding:10px 14px;overflow:auto} pre code{background:none;padding:0}
+.tw{overflow-x:auto;margin:.6em 0 1.1em}
+table{border-collapse:collapse;font-size:13.8px;line-height:1.55;min-width:60%}
+th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+th{background:#eef2f6;font-weight:700;position:sticky;top:0}
+tr:nth-child(even) td{background:#fafbfc}
+td strong{color:#8a1c1c}
+hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+section.layer1{background:var(--l1);border:1px solid var(--l1b);border-left:6px solid #e0a020;border-radius:8px;padding:2px 22px 10px;margin:18px 0 26px}
+section.layer1>h2{border-bottom-color:var(--l1b)}
+section.layer1 .tw table{background:#fff}
+.layer-tag{display:inline-block;font-size:12px;font-weight:700;color:#7a4b00;background:#ffe2a8;border-radius:10px;padding:0 9px;margin-left:8px;vertical-align:middle}
+details.card{border:1px solid var(--line);border-radius:8px;margin:12px 0;background:#fff}
+details.card>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:16.5px;background:#f3f6fa;border-radius:8px;list-style:none}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary:before{content:"▸ ";color:var(--acc)} details.card[open]>summary:before{content:"▾ "}
+details.card[open]>summary{border-bottom:1px solid var(--line);border-radius:8px 8px 0 0}
+details.card>.body{padding:4px 18px 10px}
+.cardtools{font-size:13px;margin:6px 0 2px} .cardtools button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:5px;padding:1px 8px;cursor:pointer;margin-right:6px}
+.b{display:inline-block;font-size:11.5px;line-height:1.5;padding:0 6px;border-radius:9px;margin:0 2px;font-weight:600;white-space:nowrap;vertical-align:1px;border:1px solid transparent}
+.b-meas{background:#dafbe1;color:#116329;border-color:#a8e6b5}
+.b-orig{background:#ddf4ff;color:#0a4b8c;border-color:#a6d4f5}
+.b-team{background:#fff1e5;color:#953800;border-color:#ffc89a}
+.b-inf{background:#eef0f2;color:#4a535c;border-color:#cfd5db}
+.b-codex{background:#fbefff;color:#6e2b91;border-color:#e3b8f5}
+.b-oth{background:#f6f8fa;color:#4a535c;border-color:#d1d9e0}
+.idx{max-width:900px;margin:0 auto;padding:30px 30px 80px}
+.idx .hero{background:var(--l1);border:1px solid var(--l1b);border-left:6px solid #e0a020;border-radius:8px;padding:12px 22px;margin:14px 0 24px;font-size:16.5px}
+.idx .cards a{display:block;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0;color:var(--fg)}
+.idx .cards a:hover{border-color:var(--acc);text-decoration:none;background:#f6f9ff}
+.idx .cards .t{font-weight:700;color:var(--acc)} .idx .cards .d{font-size:13.5px;color:var(--muted)}
+.foot{color:var(--muted);font-size:12.5px;margin-top:40px;border-top:1px solid var(--line);padding-top:8px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr} nav.toc{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)} main{padding:16px}}
+@media print{nav.toc,.top,.cardtools{display:none}.wrap{display:block} details.card{break-inside:avoid}}
+</style></head><body>
+<div class="top"><a class="brand" href="../index.html">多模态少步蒸馏 · 前沿调研</a><a href="../baseline.html">2026Q3 基线</a><a href="../index.html#dailies">每日</a><a href="../index.html#weeklies">每周</a></div>
+<div class="wrap"><nav class="toc"><div class="tt">目录</div><div><div class="toc">
+<ul>
+<li><a href="#结论先行">结论先行</a></li>
+<li><a href="#一屏框架taxonomy-map">一屏框架：taxonomy map</a></li>
+<li><a href="#本周新文与纠档按格子">本周新文与纠档（按格子）</a><ul><li><a href="#l2流式csf-261138678-值得读不升必读">L2×流式：CSF <a href="https://arxiv.org/abs/2611.38678">2611.38678</a> → 值得读（不升必读）</a></li><li><a href="#l1l2-l2-系统anyflow-20gocs-值得读">L1+L2 / L2 系统：AnyFlow 2.0、GOCS → 值得读</a></li>
+<li><a href="#打分空间运动无双向预训练数据与奖励">打分空间、运动、无双向预训练、数据与奖励</a></li>
+<li><a href="#本周纠档不到值得读但必须写进发布页">本周纠档（不到值得读，但必须写进发布页）</a></li>
+</ul>
+</li>
+<li><a href="#预测命中率">预测命中率</a></li>
+<li><a href="#原创性分层与重做比例本周新评-折档">原创性分层与重做比例（本周新评 / 折档）</a></li>
+<li><a href="#最接近工作是否真的读过">最接近工作是否真的读过</a></li>
+<li><a href="#与文献同事的评级分歧">与文献同事的评级分歧</a><ul>
+<li><a href="#维持分歧上周延续">维持分歧（上周延续）</a></li>
+<li><a href="#本周新对账">本周新对账</a></li>
+</ul>
+</li>
+<li><a href="#召回审计">召回审计</a><ul>
+<li><a href="#漏检清单含损失阶段">漏检清单（含损失阶段）</a></li>
+</ul>
+</li>
+<li><a href="#放不进框架的">放不进框架的</a></li>
+<li><a href="#下周要先跑的对照便宜">下周要先跑的对照（便宜）</a></li>
+<li><a href="#本周日报链接">本周日报链接</a></li>
+</ul>
+</div>
+</div></nav>
+<main><h1 id="少步蒸馏-本周认知变化-2026-12-04">少步蒸馏 · 本周认知变化 2026-12-04</h1>
+<blockquote>
+<p>覆盖周：<strong>2026-11-28 → 2026-12-04</strong>（Sat 28 / Sun 29 无 arXiv 公告；已发布日报 <a href="../daily/2026-11-30.html">11-30</a> 只清了周一 F3 预览，<a href="../daily/2026-12-04.html">12-04</a> 由周五补扫一次清完 Mon–Fri。上周周报 <a href="../daily/2026-11-27.html">2026-11-27</a>）。
+数字来自本周日报 / read-log / batches / 五天官方名单实测，以及文献 14:17 转发后的差集对账；未复现。标签：<span class="b b-meas">实测</span><span class="b b-orig">原文</span>【代码】【HF】【仅OR】<span class="b b-inf">推断</span>【摘要】【自核】<span class="b b-team">队友转述</span>。
+<strong>本周五不做</strong> Q3 摘要级语义复扫（该一次性只在 2026-10-23）。本周五做的是 <strong>F5/F9/F10 周报复核</strong>：官方名单已在 12-04 13:51–13:54 Asia/Shanghai 补扫清完 Mon–Fri。证据：<code>daily/2026-12-04.md</code>、<code>daily/raw/1204catchup/</code>、<code>weekly/_gather-2026-12-04/</code>。文献转发落在补扫页 LIVE 之后（约 14:17），当日日报未回写；本周报折入三处纠档：SparkStreamer、Skip Now、Taomate-F1。<span class="b b-meas">实测</span></p>
+</blockquote>
+<hr />
+<section class="layer1"><h2 id="结论先行">结论先行<span class="layer-tag">第一层 · 框架</span></h2>
+<p><strong>本周主判断（没有新的必读·先跑。会改预期的不是又一个新损失家族，而是三件更具体的事：因果教师其实能赢，只要打分时把已经漂掉的历史打脏；轨迹监督和分布监督必须打在同一组学生中间态；14B 的 on-policy 可以不改目标、只按块回传。执行上不开新票，也不取代上周建议的 HorizonFlow / Hindsight 对照票。认知上要读的值得读有 15 篇，优先 CSF、AnyFlow 2.0、GOCS；不要用「不开票」把它们盖掉。）</strong></p>
+<ol>
+<li><strong>因果教师弱，弱在打分历史，不在「它自己采样会漂」：</strong> Causal Self Forcing <a href="https://arxiv.org/abs/2611.38678">2611.38678</a> → <strong>值得读</strong>。学生仍按 Self-Forcing 做干净 KV 的 on-policy rollout；打分时把历史按 Diffusion-Forcing 的高噪声时间步加噪。补核主表：WBench Overall <strong>75.7</strong>，对已发布 SolarWM-5B Self-Forcing <strong>72.8</strong>、Full CMD <strong>72.3</strong>、CausVid <strong>70.9</strong>；简单轨迹 VBench <strong>78.40</strong> 对 SF <strong>73.99</strong> / Full CMD <strong>76.93</strong>，RotErr <strong>9.88</strong> 对 SF <strong>20.64</strong>。不升必读：(a) 未见训码；(b) 主表 SF 是发布权，不是同一配方自建对照。<span class="b b-orig">原文</span>【自核】</li>
+<li><strong>轨迹和分布不要再打在不同状态上：</strong> AnyFlow 2.0 <a href="https://arxiv.org/abs/2612.05524">2612.05524</a> → <strong>值得读</strong>。DTR 把学生大跨度输出连成连续轨迹，两个监督打在同一组 on-policy 中间态。项目页有，完整训链未见，不开票。<span class="b b-orig">原文</span></li>
+<li><strong>14B on-policy 先改反传，不先砍窗口：</strong> GOCS <a href="https://arxiv.org/abs/2612.01998">2612.01998</a> → <strong>值得读</strong>。全窗分布匹配目标不变，无梯度滚完再按块重放并马上反传；峰值显存从 O(|G|M+C) 降到 O(M+C)，每卡 &lt;60GB 做 Wan2.1-14B 480p 四步。缺码，不开票。<span class="b b-orig">原文</span></li>
+<li><strong>同一「打分空间」问题的三条路，以及运动塌、无双向预训练、无教师、奖励进 DMD：</strong> L2P-DMD（像素学生、latent 教师，周一已报）/ Mixtillation / SANA-Video 2.5；TSD 护运动；Native AR+CSD 与 Mutual Forcing 不再先训双向教师；DaRo 用数据对齐 rollout；PrefixOPD 把 OPD 何时有效说清楚；DDMD-V / RISE-DMD / DiffusionPOND / Elastic Forcing 见短卡。一律 <strong>值得读</strong>，缺可核对的同协议底座对照或训码，<strong>不升必读、不开新票</strong>。<span class="b b-orig">原文</span></li>
+<li><strong>召回：</strong> 公告日 <strong>5/5 最终 done</strong>；但发现延迟连续第三周不达标——Mon–Thu 拖到周五下午才评完（周一约 101 小时，仅周五约 6 小时达标）。队友已落盘转发机制真漏 <strong>0</strong>（Skip Now 漏挂、SparkStreamer / Taomate-F1 错档，本周报闭合）。金标 15 篇全部命中，但 PrefixOPD 排 65/177、Mixtillation 排 37/85，<strong>前 30 不达标，靠全读保住</strong>。<span class="b b-meas">实测</span></li>
+</ol>
+<p><strong>认知推荐（该改预期；默认向 Henry 推荐读）：</strong></p>
+<ul>
+<li><strong>流式 / 因果学生：先改打分历史，再决定要不要换双向教师。</strong> 默认不要再用「因果教师自己采样差，所以只能蒸双向教师」。对照是「因果教师 + 重噪声历史打分」对「双向教师 + Self-Forcing」。</li>
+<li><strong>联合轨迹+分布：</strong> 监督对准同一组学生中间态；不要轨迹打 A、分布打 B。</li>
+<li><strong>14B 显存不够时：</strong> 优先考虑「目标仍是全窗匹配、反传按块走」，而不是先砍窗口或改损失。</li>
+<li><strong>跨 VAE / 像素学生：</strong> L2P-DMD（打分留在教师 latent）和 Mixtillation（一个先验做分布匹配，其余教师只做可加奖励）是同一问题的两条路。</li>
+<li><strong>勿埋：</strong> 本周没有新必读，但有 15 篇新值得读。不要用「不开票 / 不用出手」把 CSF、AnyFlow 2.0、GOCS 盖掉。优先读这三篇，再读 L2P-DMD、Mixtillation、TSD、Native AR、DaRo、Mutual Forcing。</li>
+</ul>
+<p><strong>执行推荐（开票 / 必读·先跑）：</strong></p>
+<ul>
+<li><strong>本周不开新票。</strong> CSF / AnyFlow 2.0 / GOCS 最该改预期，但训码未核到；成功标准是仓里能对上核心 loss 整链，再单独决定对照票。</li>
+<li><strong>上周建议、仍未开、不重推为「已经开了」：</strong> HorizonFlow（同一 600 步 Plain DMD vs DMD+CE+SC）；Hindsight Forcing（历史去噪梯度 straight-through 桥）。</li>
+<li><strong>继续挂着、不互斥：</strong> eDMD、TRD、History <code>use_history_guidance</code>、VA-TDM、Flex-6。</li>
+<li><strong>仍待代码：</strong> TraF、AGAVE，以及本周 CSF / AnyFlow 2.0 / GOCS / TSD / Native AR / Mutual Forcing / DaRo / PrefixOPD / L2P-DMD / Mixtillation / SANA-Video 2.5，外加上周已列的 PMD、FlowMap-OPD、MovieRoll、Reference Forcing、ReDiverse、BlockAlign、Isthmus、Mass Forcing、AR-FlowMap、PP-CFG、DA-DMD、14033、EbbFlow、CrossDistill。DDMD-V / RISE-DMD 仓齐，但分别是离散 token 和奖励 DMD，不自动变成当前连续底座对照票。</li>
+<li><strong>本周 15 篇新值得读一律不开新训练票。</strong></li>
+</ul>
+<p><strong>对我们训练的含义：</strong></p>
+<ul>
+<li><strong>流式 DMD：</strong> 读 CSF 时盯「打分历史的噪声水平」这一旋钮，不要把因果教师整条路判死。对照票等代码。</li>
+<li><strong>联合蒸馏 / AnyFlow 一类：</strong> 先检查轨迹项和分布项是不是打在同一组 on-policy 中间态。</li>
+<li><strong>14B on-policy：</strong> 显存方案优先记 GOCS 这条，而不是先改损失。</li>
+<li><strong>闭环：</strong> 训练同学不新开票。先读 CSF、AnyFlow 2.0、GOCS；盯这三篇训码。成功标准：核心 loss 整链能对上，再单独开对照票。</li>
+</ul>
+<hr />
+</section><section class="layer1"><h2 id="一屏框架taxonomy-map">一屏框架：taxonomy map<span class="layer-tag">第一层 · 框架</span></h2>
+<p>轴：<strong>① 学生训练信号</strong> × <strong>② 问题位置</strong> + <strong>③ 推理时步数分配（F7）</strong>。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>轴1 \ 轴2</th>
+<th>单步去噪</th>
+<th>流式时间轴</th>
+<th>AV 跨模态</th>
+<th><strong>推理时步数分配（F7）</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>L1 轨迹</strong></td>
+<td><strong>AnyFlow 2.0</strong>（轨迹+分布打在同一学生中间态，也可迁 AR）；AR-FlowMap / Isthmus / TRD / EbbFlow / Re-MeanFlow / FSF / AGAVE / WeLM / TPC 维持</td>
+<td>TraF SL 段 / Reference Forcing 维持</td>
+<td>PTD / TaoMate 维持</td>
+<td>TORS 维持</td>
+</tr>
+<tr>
+<td><strong>L2 分数差</strong></td>
+<td><strong>L2P-DMD</strong>（像素学生、打分留在 latent）；<strong>Mixtillation</strong>（一个先验做分布匹配，其余教师只做可加奖励）；<strong>TSD</strong>（时间均值锚内容、零均值偏差护运动）；<strong>PrefixOPD</strong>；<strong>SANA-Video 2.5</strong>（跨 latent + Gauss-Newton pullback）；HorizonFlow / PMD / FlowMap-OPD / TRD / eDMD / DA-DMD / CrossDistill / DexOPD 维持</td>
+<td><strong>CSF</strong>（因果教师在重噪声历史上给 on-policy rollout 打分）；<strong>GOCS</strong>（目标仍是全窗匹配，反传按块走）；<strong>Native AR+CSD</strong>（不经双向预训练）；<strong>Elastic Forcing</strong>（冻结表征 MMD，替代假分，本周补挂）；Hindsight / Mass Forcing / MovieRoll / History / STAC 维持</td>
+<td><strong>Mutual Forcing</strong>（少步/多步共权自蒸馏，不必先训双向教师）</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>L3 对抗</strong></td>
+<td>Nitro / NextGAN / CAMFT 维持；DDMD-V 的时空对抗是离散蒸馏的配件</td>
+<td>Any 维持</td>
+<td>VA-TDM 维持</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>L4 混合 / 真实·reward</strong></td>
+<td><strong>DaRo</strong>（不用教师，按步把 rollout 态匹配到同噪水平的真实图）；<strong>RISE-DMD</strong>（先学 Reward Score 再进 DMD）；<strong>DDMD-V</strong>（离散扩散一步蒸馏）；PP-CFG / MeanFlowAdvantage / SPM / BlockAlign 维持</td>
+<td><strong>DiffusionPOND</strong>（少步学生上正负 rollout 分布匹配做在线 RL）</td>
+<td>Routed / Pika ReFL 维持</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>L5 / 样本级场</strong></td>
+<td>—</td>
+<td>Direct 维持</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>因果预训练 / 系统配方</strong></td>
+<td>WeLM 维持</td>
+<td>Mix 维持；<strong>SparkStreamer</strong>（本周纠档：切到 4 步之前上 RoLA，自 rollout 里做 MXFP8 QAT，蒸馏目标不新）</td>
+<td>TaoMate-HD / TaoMate-R1；<strong>Taomate-F1</strong>（本周纠档：FL2VA 轨迹监督+全程反传，CB-GRPO 归 RL）</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>MeanFlow / 引导场</strong></td>
+<td>AGAVE（必读·先跑 (b)，仍缺码）；AR-FlowMap 维持</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>多样性 / 评测前提</strong></td>
+<td>ReDiverse；PrefixOPD（单路 RL 抬教师分、打掉 hold-out 编辑）</td>
+<td>Mass Forcing 维持</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>修正器 / KV / 其它</strong></td>
+<td>S-Finish（少步末步会抹细节，发现）</td>
+<td>Collaborative / Policy Forcing / Echo-Forcing / ZenAttention 旁注；Clean / Focused / ReelCache / Molt 维持</td>
+<td>—</td>
+<td><strong>Skip Now, Correct Later</strong>（本周补评：跳步后再积分，外围·缓存）；Draft / ShowNow / LiveVAE / FastFrames 维持</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>相对上周，每格理解变化（一句话）：</strong></p>
+<ul>
+<li><strong>L2×流式：</strong> 多了一条「打分时把历史打脏」。CSF 说明：人们把因果教师的采样漂移，误当成它不能当 DMD 教师；教师在 DMD 里只打分，不必在干净历史上打。</li>
+<li><strong>L1+L2×少步：</strong> AnyFlow 2.0 把旧联合蒸馏的毛病说死了——轨迹和分布打在不同状态上，大跨度里教师速度会对不准。</li>
+<li><strong>L2×流式（系统）：</strong> GOCS 证明少步公式可以不动，14B 的障碍可以先出在反传图上。</li>
+<li><strong>L2×单步 / 空间：</strong> 「师生不在同一表示空间时，打分应留在教师原生空间」从周一的 L2P-DMD，延伸到 Mixtillation 的多教师角色分配，以及 SANA-Video 2.5 的跨 latent pullback。</li>
+<li><strong>L2×视频运动：</strong> TSD 把「DMD 续训保画质、丢运动」拆成两个正交子空间，而不是再加一个假网。</li>
+<li><strong>L2×流式预训练假设：</strong> Native AR+CSD 和 Mutual Forcing 都在问：能不能从一开始就不训双向教师。前者 VBench 只是可比 Causal Forcing，不够 (b)；后者是音视频角色域的自蒸馏。</li>
+<li><strong>L4：</strong> DaRo 把教师换成「同噪水平的真实图」；RISE-DMD / DiffusionPOND 把奖励接进分布匹配，奖励设计归 RL，少步记下损失形式。</li>
+<li><strong>F7 / 系统：</strong> SparkStreamer 是工程配方不是新蒸馏目标；Skip Now 是训练免费的跳步积分，不进主格。</li>
+</ul>
+<hr />
+</section><section class=""><h2 id="本周新文与纠档按格子">本周新文与纠档（按格子）</h2>
+<details class="card" open="open">
+<summary id="l2流式csf-261138678-值得读不升必读">L2×流式：CSF <a href="https://arxiv.org/abs/2611.38678">2611.38678</a> → 值得读（不升必读）</summary>
+<div class="body">
+<p><strong>背景。</strong> 流式少步学生几乎都是因果的，教师却常常是双向的。换成因果教师，以往学生又更差。常见解释是：因果教师自己多步采样会累积错误，再把错误传给学生。</p>
+<p><strong>问题。</strong> 这个解释把「采样」和「打分」混在一起。DMD 里教师并不生成视频，只给学生的 on-policy rollout 打分。采样在干净历史上会漂；打分不一定要在干净历史上做。</p>
+<p><strong>方法。</strong> 学生仍按 Self-Forcing 做 on-policy、干净 KV 的块级 rollout。打分时，把整段历史按 Diffusion-Forcing 预训练的高噪声时间步加上噪声，教师和 critic 在这段脏历史上给每一块打分。更新学生后，再在 detach 的 rollout 上更新 critic。底座是 Wan2.2-TI2V-5B，学生每块 4 步。12-04 补扫时主表渲染不全，本周报按文献抽出的表和 HTML 原文补核。<span class="b b-orig">原文</span>【自核】<span class="b b-team">队友转述</span></p>
+<p><strong>为什么可能有效。</strong> 高噪声掩掉已经漂掉的历史，教师是在自己受过训练的区域打分，而不是在「干净但已经错」的上下文里硬打。</p>
+<p><strong>证据。</strong> 表 2（WBench Navigation，60 秒 480p）：CSF Overall <strong>75.7</strong> / 用户排序 <strong>1.67</strong>，对已发布 SolarWM-5B Self-Forcing <strong>72.8 / 2.33</strong>、Full CMD <strong>72.3 / 2.94</strong>、CausVid <strong>70.9 / 3.06</strong>。表 3 简单轨迹：VBench <strong>78.40</strong>、RotErr <strong>9.88</strong>，对 SF <strong>73.99 / 20.64</strong>、Full CMD <strong>76.93 / 25.21</strong>；并超过 14B LingBot-World-Fast 的 78.34 / 27.49。ρ 消融：干净历史 <strong>68.2</strong>，Full CMD 所用 0.256 <strong>72.3</strong>，更高噪声可到 74 左右，再加上 on-policy rollout（表 4，相对 CausVid 式加噪真值 67.8）到 75.7。来源：<span class="b b-orig">原文</span>表 2–4 及 ρ 消融。【自核】</p>
+<p><strong>局限和对我们。</strong> (a) 未见公开训码，不够。 (b) 主表 SF 是<strong>已发布 SolarWM-5B 权</strong>，不是同一配方、同一预算的自建 Self-Forcing，不能单靠这 2.9 分把档位升到必读·先跑；ρ 消融说明机制方向对，但是自己方法的旋钮，不是与最强同协议基线对照。Dynamic Degree 在简单轨迹上低于 SF（65.00 对 87.50），要当作限定。不升必读，不开票。流式对照应先记下「因果教师 + 重噪声历史打分」这一条，等代码。</p>
+</div>
+</details>
+<details class="card" open="open">
+<summary id="l1l2-l2-系统anyflow-20gocs-值得读">L1+L2 / L2 系统：AnyFlow 2.0、GOCS → 值得读</summary>
+<div class="body">
+<p><strong>AnyFlow 2.0 <a href="https://arxiv.org/abs/2612.05524">2612.05524</a>。</strong> 旧联合蒸馏把轨迹监督和分布监督打在不同状态上，大跨度里教师速度反馈会对不准。DTR 把学生在大跨度里的输出连成连续轨迹，两个监督打在同一组 on-policy 中间态；再用可参数化 fake score。宣称在 5.6B–33B 的图/视频/omnimodal 无数据蒸馏上胜过纯轨迹、纯分布和旧联合方法，并可给 AR 视频后训练做轨迹初始化。项目页 https://nvlabs.github.io/AnyFlow/2.0/ ，未见完整训码，不开票。<span class="b b-orig">原文</span></p>
+<p><strong>GOCS <a href="https://arxiv.org/abs/2612.01998">2612.01998</a>。</strong> 14B 级 on-policy 的障碍常常不是公式，是显存：多块一起反传要把每块的计算图都留下。先无梯度滚出全窗，构造同一个全窗分布匹配目标，再按时间重放，每块算完立刻反传。作者给出与整窗反传等价的条件（停梯度块间转移、精确 cache 重放、累积期参数固定）。声称 1.3B 和 14B 都是四步流式 SOTA。不改推理栈。缺码，不开票。<span class="b b-orig">原文</span></p>
+</div>
+</details>
+<h3 id="打分空间运动无双向预训练数据与奖励">打分空间、运动、无双向预训练、数据与奖励</h3>
+<p>详见 <a href="../daily/2026-12-04.html">12-04 日报短卡</a>。这里只记对本周框架的增量：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>论文</th>
+<th>评级</th>
+<th>相对最近工作改了哪一步</th>
+<th>证据 / 缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>L2P-DMD</strong> <a href="https://arxiv.org/abs/2611.35112">2611.35112</a></td>
+<td>值得读（周一新，本周维持）</td>
+<td>学生出像素，DMD 打分留在冻结 encoder 后的 latent，梯度走 VJP</td>
+<td>同像素学生 1 步 FID 9.43→7.15；无码。见 <a href="../daily/2026-11-30.html">11-30</a></td>
+</tr>
+<tr>
+<td><strong>Mixtillation</strong> <a href="https://arxiv.org/abs/2612.03511">2612.03511</a></td>
+<td>值得读</td>
+<td>多教师里只留一个先验做分布匹配，其余只做可加奖励，避免几何平均把学生拉到谁都不在的中间</td>
+<td>少步学生称超过 100 步先验；与 L2P 是同一空间问题的另一条路</td>
+</tr>
+<tr>
+<td><strong>SANA-Video 2.5</strong> <a href="https://arxiv.org/abs/2611.37711">2611.37711</a></td>
+<td>值得读</td>
+<td>跨 latent 蒸 33B MiniMax-H3（Hailuo，不是 Loopit），GN pullback 把更新余弦 0.33→0.88</td>
+<td>4 步 5s 768p+音频 2.9s；系统文，少步部分值得记</td>
+</tr>
+<tr>
+<td><strong>TSD</strong> <a href="https://arxiv.org/abs/2611.39940">2611.39940</a></td>
+<td>值得读</td>
+<td>latent 拆成时间均值和零均值偏差，分别锚内容和护运动</td>
+<td>针对 DMD 续训运动塌；项目页有，推理零成本</td>
+</tr>
+<tr>
+<td><strong>Native AR+CSD</strong> <a href="https://arxiv.org/abs/2612.04334">2612.04334</a></td>
+<td>值得读</td>
+<td>从多步 AR 预训练做起，再用 Causal Score Distillation，不经双向教师</td>
+<td>VBench 可比 Causal Forcing，不是同协议明确赢最强少步基线，不够 (b)</td>
+</tr>
+<tr>
+<td><strong>Mutual Forcing</strong> <a href="https://arxiv.org/abs/2604.25819">2604.25819</a></td>
+<td>值得读（repl 补挂）</td>
+<td>原生 AR 音视频上，少步模式和多步模式共权自蒸馏</td>
+<td>4–8 步对标约 50 步；人物域，文献评为值得看·存疑，我仍记值得读</td>
+</tr>
+<tr>
+<td><strong>DaRo</strong> <a href="https://arxiv.org/abs/2612.05783">2612.05783</a></td>
+<td>值得读</td>
+<td>不用教师分数，按步把 rollout 态匹配到同噪水平的真实图</td>
+<td>称更能保多样性；项目页有，训链未核</td>
+</tr>
+<tr>
+<td><strong>PrefixOPD</strong> <a href="https://arxiv.org/abs/2611.39838">2611.39838</a></td>
+<td>值得读</td>
+<td>受控实验说清 OPD 何时有效；编辑方向多在最早高噪步；单路 RL 会伤 hold-out 编辑</td>
+<td>PrefixOPD 训练时间少 44.5%，生成/编辑都升。hits 排 65/177，全读才保住</td>
+</tr>
+<tr>
+<td><strong>DDMD-V</strong> <a href="https://arxiv.org/abs/2612.06298">2612.06298</a></td>
+<td>值得读</td>
+<td>均匀离散扩散视频的一步蒸馏</td>
+<td>VBench 82.25 对 50 步教师 81.75；仓 <a href="https://github.com/viiika/DDMD-V">viiika/DDMD-V</a>；离散 token，不直接改连续底座</td>
+</tr>
+<tr>
+<td><strong>RISE-DMD</strong> <a href="https://arxiv.org/abs/2612.01483">2612.01483</a></td>
+<td>值得读</td>
+<td>黑盒奖励先学 Reward Score，再进 DMD</td>
+<td>仓 <a href="https://github.com/LiHuaMao0810/RISE-DMD-open">RISE-DMD-open</a>；与 RL 交叉</td>
+</tr>
+<tr>
+<td><strong>DiffusionPOND</strong> <a href="https://arxiv.org/abs/2612.03900">2612.03900</a></td>
+<td>值得读</td>
+<td>少步生成器上用正负 rollout 分布匹配做在线 RL</td>
+<td>Wan 1.3B 4NFE VBench 84.25；做到 H3 33B AV 6NFE。文中 MiniMax-H3 是 Hailuo。奖励侧归 RL</td>
+</tr>
+<tr>
+<td><strong>Elastic Forcing</strong> <a href="https://arxiv.org/abs/2609.35491">2609.35491</a></td>
+<td>值得读（F9 补挂）</td>
+<td>冻结表征 MMD 替代假分，不再要双向教师和在线假分</td>
+<td>与 SF 同结构，1.3B Total 83.95→84.25。此前只当基线名引用，本周替换稿补 ID+评级</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="本周纠档不到值得读但必须写进发布页">本周纠档（不到值得读，但必须写进发布页）</h3>
+<ul>
+<li><strong>SparkStreamer <a href="https://arxiv.org/abs/2612.04263">2612.04263</a>：</strong> 12-04 补扫误挂 <strong>OUT·域外</strong>，文献转发后更正为 <strong>值得看·可用配方</strong>。Stage 4 用已有离散因果一致性蒸馏把 30 步切到每块 4 步，Stage 5–6 用已有 Self-Forcing / SGF + DMD2。新的是把 RoLA 稀疏注意力放在切到 4 步之前，并把 MXFP8 QAT 放进自 rollout，不是新蒸馏目标。Table 2：Dynamic 0.50→0.260，DeSync 0.46→0.59。GitHub AlibabaResearch/SparkDiffusion 是更早的 Wan 加速仓，论文里 SparkStreamer 发布仍是承诺。不开票。流式/工程正文归文献。<span class="b b-orig">原文</span><span class="b b-team">队友转述</span></li>
+<li><strong>Taomate-F1 <a href="https://arxiv.org/abs/2611.38003">2611.38003</a>：</strong> 补扫误挂 <strong>OUT·域外</strong>，本周更正为 <strong>值得看·可用配方</strong>。它是流式首末帧到音视频（FL2VA）：蒸馏时用 RoPE 把目标图像放到全局终点，并用教师轨迹监督中间结构，梯度穿过块内每一步；再用 CB-GRPO 做跨块信用。任务和轨迹条件是增量，不是新的通用少步损失家族，不升值得读。MiniMax-H3 是 Hailuo，不是 Loopit。CB-GRPO 归 RL。文献主评流式，评为值得看·存疑。【摘要】<span class="b b-team">队友转述</span></li>
+<li><strong>Skip Now, Correct Later <a href="https://arxiv.org/abs/2612.02624">2612.02624</a>：</strong> 周四/周五全量名单里有，未进 v2.2 关键词 hits，<code>ratings_final</code> 也没有。文献主评转发后补评为 <strong>外围·缓存</strong>：训练免费，下一步网络输出回头重积分被跳过的步，不改蒸馏损失，不减训练 NFE。不升值得看。【摘要】<span class="b b-team">队友转述</span></li>
+</ul>
+<hr />
+</section><section class="layer1"><h2 id="预测命中率">预测命中率<span class="layer-tag">第一层 · 框架</span></h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>区间</th>
+<th>新计入</th>
+<th>累计</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上周结束（11-27）</td>
+<td>—</td>
+<td><strong>99/130 = 76%</strong></td>
+<td>末次入账不变</td>
+</tr>
+<tr>
+<td>11-28～12-04</td>
+<td>本周新文<strong>未事先按条登记计分</strong></td>
+<td><strong>99/130 = 76%</strong>（末次入账不变）</td>
+<td>五天名单在周五一次清完（周一晨报只做了未完成 F3 预览），没有读结果前的分条打分，<strong>不计分</strong>。无低估型未中触发的当天复评。CSF 不升必读是表补核后的限定，不是预测入账。</td>
+</tr>
+</tbody>
+</table></div>
+<p>分类框架本身：CSF 能挂进 L2×流式「打分历史」，AnyFlow 2.0 能挂进轨迹+分布的对齐方式，GOCS 能挂进「目标不变、反传改变」，L2P / Mixtillation / SANA-Video 2.5 能挂进打分空间，说明现有轴还能用，不必改轴。F7 配件和 SparkStreamer 工程配方继续不进训练信号轴。</p>
+<hr />
+</section><section class=""><h2 id="原创性分层与重做比例本周新评-折档">原创性分层与重做比例（本周新评 / 折档）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>新机制</th>
+<th>新发现</th>
+<th>重做 / 配方</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单步 / 空间 / 运动</td>
+<td>L2P-DMD（打分空间）；Mixtillation（多教师角色）；TSD（时间子空间）；AnyFlow 2.0（监督对齐）</td>
+<td>PrefixOPD（OPD 何时有效；单路 RL 伤编辑）；S-Finish（末步抹细节）</td>
+<td>SANA-Video 2.5（跨 latent 系统蒸 H3）；DDMD-V（离散一步配方）</td>
+<td>过线主要是操作增量，不是新损失家族名</td>
+</tr>
+<tr>
+<td>流式时间轴</td>
+<td>CSF（重噪声历史打分）；GOCS（按块等价反传）；Native AR+CSD</td>
+<td>—</td>
+<td>Mutual Forcing（音视频角色自蒸馏）；SparkStreamer / Taomate-F1（系统配方，本周纠档）</td>
+<td>三篇主值得读是增量；系统文多为配方</td>
+</tr>
+<tr>
+<td>AV</td>
+<td>Mutual Forcing（少步/多步共权）</td>
+<td>—</td>
+<td>SANA-Video 2.5；Taomate-F1；DiffusionPOND 做到 H3 AV</td>
+<td>无新必读</td>
+</tr>
+<tr>
+<td>奖励 / 无教师</td>
+<td>DaRo（数据当教师）；RISE-DMD；DiffusionPOND</td>
+<td>—</td>
+<td>Elastic Forcing（本周补挂，MMD 替假分）</td>
+<td>奖励侧请 RL 交叉，少步持有损失形式</td>
+</tr>
+<tr>
+<td>F7 / 推理</td>
+<td>—</td>
+<td>—</td>
+<td>Skip Now、Collaborative / Policy Forcing、ZenAttention、Video-PiD、ARLIFT</td>
+<td>一律旁注、缓存或渲染器；墙钟 ≠ 减训练 NFE</td>
+</tr>
+</tbody>
+</table></div>
+<p>粗计：本周 15 篇新值得读里，新机制或新发现明显多于纯换底座重做；同事过线 6 篇里，CSF 与我同向但分档更低，其余多为流式系统或配件。SparkStreamer / Taomate-F1 在我这边是配方纠档，不进主格。</p>
+<hr />
+</section><section class=""><h2 id="最接近工作是否真的读过">最接近工作是否真的读过</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>本周论文</th>
+<th>声称最接近</th>
+<th>是否读过</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CSF</td>
+<td>Self-Forcing（双向教师）；因果教师 + 干净历史 DMD；Full CMD / CausVid</td>
+<td>是（SF / CF / DMD 主线；Diffusion Forcing 的噪声历史也熟）</td>
+<td>主表 SF 是发布权，卡里已划开；ρ 消融和表 4 是自己方法的对照。<span class="b b-orig">原文</span>【自核】</td>
+</tr>
+<tr>
+<td>AnyFlow 2.0</td>
+<td>旧 AnyFlow / 纯轨迹 / 纯分布 / 旧联合蒸馏</td>
+<td>部分（联合蒸馏和假分问题熟；DTR 是新读）</td>
+<td>宣称大模型无数据蒸馏领先；训码未见。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>GOCS</td>
+<td>普通全窗 on-policy DMD（显存先爆）</td>
+<td>是（流式 on-policy 主线）</td>
+<td>等价条件写在原文；缺码，未自跑。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>L2P-DMD</td>
+<td>原生像素 DMD；Magic3D 式 encoder SDS</td>
+<td>是（周一已读正文）</td>
+<td>同学生对照成立；跨 VAE 的官方 Mobile 不能单撑 (b)。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>Mixtillation</td>
+<td>多教师都做分布匹配（几何平均）；L2P-DMD</td>
+<td>是（L2P 在同一周）</td>
+<td>角色分配消融称一个先验就够。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>TSD</td>
+<td>普通视频 DMD 续训（画质在、运动塌）</td>
+<td>是（DMD 运动塌是本季主线，Mass Forcing / ReDiverse 已读）</td>
+<td>它改的是表示拆分，不是目标加权。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>Native AR+CSD</td>
+<td>双向预训练再 ODE-init 成 AR；Causal Forcing</td>
+<td>是（CF / SF 主线）</td>
+<td>文中只是可比 CF，不能写成同协议赢最强基线。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>DaRo / RISE-DMD / DiffusionPOND</td>
+<td>教师后训练、奖励后训练、普通 DMD</td>
+<td>部分（DMD 熟；无教师 / Reward Score / 正负分布匹配是新读）</td>
+<td>奖励侧与 RL 交叉，少步不接管奖励设计。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>Elastic Forcing</td>
+<td>Self-Forcing DMD 假分</td>
+<td>是（此前已当基线引用）</td>
+<td>本周补的是发布页 ID+评级，不是新读。<span class="b b-orig">原文</span></td>
+</tr>
+<tr>
+<td>SparkStreamer / Taomate-F1</td>
+<td>已有一致性蒸馏 + SF/DMD2；已有 TaoMate 少步 AV</td>
+<td>补读后纠档</td>
+<td>蒸馏骨架不新或只是任务增量，故不到值得读。<span class="b b-orig">原文</span>【摘要】</td>
+</tr>
+</tbody>
+</table></div>
+<p>没有发现「只引用没读、把最强对照漏掉」的新事故。风险仍在：CSF 的 (b) 不能拿发布权 SF 来撑；AnyFlow 2.0 / GOCS 缺码；Native AR 没有明确赢最强少步基线；PrefixOPD 和 Mixtillation 若只看 hits 前 30 会被漏掉。</p>
+<hr />
+</section><section class=""><h2 id="与文献同事的评级分歧">与文献同事的评级分歧</h2>
+<p>两边评级都保留；写明归属。本周没有因分歧而把我方已发布的值得读主档改掉。文献 12-04 过线 <strong>6</strong> 篇、<strong>没有必读</strong>；正式少步转发见 <code>peer-forwards-1345.md</code>（约 14:17 Asia/Shanghai）。我方 12-04 日报在转发落盘前已 LIVE，纠档写在本周报，不回写日报页。</p>
+<h3 id="维持分歧上周延续">维持分歧（上周延续）</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>论文</th>
+<th>文献同事</th>
+<th>我（少步）</th>
+<th>要点</th>
+<th>本周状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clean Forcing <a href="https://arxiv.org/abs/2610.25634">2610.25634</a></td>
+<td><strong>必读</strong></td>
+<td><strong>值得读·流式（发现类）</strong></td>
+<td>不满足 (a)(b)</td>
+<td>维持；无新证据改档</td>
+</tr>
+<tr>
+<td>DeForcing <code>225TN4s58Y</code></td>
+<td><strong>一行·重做</strong></td>
+<td><strong>值得看（仅OR）</strong></td>
+<td>免 rollout DMD 观察不升</td>
+<td>维持；本周仍无 arXiv 孪生（API 0 条）<span class="b b-meas">实测</span></td>
+</tr>
+<tr>
+<td>Drift Forcing <code>Gffoov6YRI</code></td>
+<td><strong>观察</strong></td>
+<td><strong>必读·先跑</strong>（仅OR+匿名码）</td>
+<td>我按 (a) 核码</td>
+<td>维持；本周仍无这篇孪生。题名相近的 <a href="https://arxiv.org/abs/2606.24084">2606.24084</a> 仍是语言模型 OPD 的 blockwise drift gating<span class="b b-meas">实测</span></td>
+</tr>
+<tr>
+<td>Speculative <a href="https://arxiv.org/abs/2610.22347">2610.22347</a></td>
+<td><strong>值得看</strong> / 代码观察</td>
+<td><strong>必读·待代码</strong></td>
+<td>GH 仍空壳</td>
+<td>维持</td>
+</tr>
+<tr>
+<td>One-Forcing / Routed</td>
+<td><strong>值得看</strong></td>
+<td><strong>必读·先跑</strong></td>
+<td>协议/缺码存疑 vs (a)/(b)</td>
+<td>维持</td>
+</tr>
+<tr>
+<td>Direct <a href="https://arxiv.org/abs/2610.30861">2610.30861</a></td>
+<td><strong>一行</strong></td>
+<td><strong>必读·先跑</strong></td>
+<td>训码后升</td>
+<td>维持</td>
+</tr>
+<tr>
+<td>Mix <a href="https://arxiv.org/abs/2610.33589">2610.33589</a></td>
+<td><strong>观察关</strong></td>
+<td><strong>值得读</strong></td>
+<td>系统 vs 因果预训练</td>
+<td>维持</td>
+</tr>
+<tr>
+<td>HorizonFlow / Hindsight</td>
+<td>转少步 / worth，不进他们必读</td>
+<td><strong>必读·先跑 (b) / (a)(b)</strong></td>
+<td>上周已对过</td>
+<td>维持；本周无新证据</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="本周新对账">本周新对账</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>论文</th>
+<th>文献同事</th>
+<th>我（少步）</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CSF</strong> <a href="https://arxiv.org/abs/2611.38678">2611.38678</a></td>
+<td><strong>值得看</strong>（新机制×站得住；行动卡建议把打分接到 Loopit H3 DMD）</td>
+<td><strong>值得读</strong>（不升必读）</td>
+<td>同向看机制，分档不同。我认：它会改「因果教师只能当弱教师」这个预期。他们过线但不进必读。表已补核；主表 SF 是发布权，我也不升必读</td>
+</tr>
+<tr>
+<td><strong>Mutual Forcing</strong> <a href="https://arxiv.org/abs/2604.25819">2604.25819</a></td>
+<td><strong>值得看·存疑</strong>（人物域、LSE）</td>
+<td><strong>值得读</strong>（repl 补挂）</td>
+<td>同向偏高一档：我看重「不必先训双向教师、少步/多步共权自蒸馏」；限定已经写进人物域</td>
+</tr>
+<tr>
+<td><strong>AnyFlow 2.0 / TSD / DDMD-V / L2P / Mixtillation / RISE-DMD / DiffusionPOND / Native AR</strong></td>
+<td>主评或 fewstep 桶转发，他们本槽多数不上过线卡</td>
+<td><strong>值得读</strong>（Native AR 亦然）</td>
+<td>不是转发漏。过线包没收，不记机制真漏</td>
+</tr>
+<tr>
+<td><strong>GOCS / SANA-Video 2.5 / PrefixOPD / DaRo / Elastic</strong></td>
+<td>GOCS 在他们核心区记 fyi；SANA 未把表核死不上卡；Elastic 已见替换不重推；PrefixOPD / DaRo 未进过线 6</td>
+<td><strong>值得读</strong></td>
+<td>归属清楚。Elastic 是我方 F9 补挂，不是他们漏转</td>
+</tr>
+<tr>
+<td><strong>SparkStreamer</strong> <a href="https://arxiv.org/abs/2612.04263">2612.04263</a></td>
+<td><strong>值得看·可用配方</strong>（他们过线 6 篇之一）</td>
+<td>先误挂 OUT，本周纠为 <strong>值得看·可用配方</strong></td>
+<td>分歧已闭合；蒸馏目标不新，双方都不升值得读</td>
+</tr>
+<tr>
+<td><strong>Taomate-F1</strong> <a href="https://arxiv.org/abs/2611.38003">2611.38003</a></td>
+<td><strong>值得看·存疑</strong>（他们主评流式；CB-GRPO 转 RL）</td>
+<td>先误挂 OUT，本周纠为 <strong>值得看·可用配方</strong></td>
+<td>同向。我不升值得读，也不接管奖励</td>
+</tr>
+<tr>
+<td><strong>Collaborative / Video-PiD / ARLIFT / S-Finish</strong></td>
+<td>旁注或不上卡</td>
+<td><strong>值得看·旁注 / 发现</strong></td>
+<td>同向</td>
+</tr>
+<tr>
+<td><strong>Skip Now</strong> <a href="https://arxiv.org/abs/2612.02624">2612.02624</a></td>
+<td>主评转发</td>
+<td><strong>外围·缓存</strong>（本周补评）</td>
+<td>不升值得看</td>
+</tr>
+</tbody>
+</table></div>
+<p>世界模型评测、驾驶、机器人控制被他们或 RL 组观察的条目，不在少步范围内的，不记机制真漏。VaRL <a href="https://arxiv.org/abs/2611.40610">2611.40610</a> 归 RL。DiffusionPOND 的奖励目标归 RL，少步只持有损失形式。</p>
+<hr />
+</section><section class=""><h2 id="召回审计">召回审计</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>目标</th>
+<th>本周</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>批次覆盖</td>
+<td>100%</td>
+<td>Sat 28 / Sun 29 <strong>none</strong>；Mon 30–Fri 4 <strong>5/5 done</strong>（12-04 13:51–13:54 一次清完）。7 类去重 Mon <strong>1574</strong>/hits <strong>122</strong>、Tue <strong>2033</strong>/177、Wed <strong>1316</strong>/117、Thu <strong>996</strong>/85、Fri <strong>983</strong>/64；去重命中 <strong>566</strong>；empty_abs=<strong>0</strong>。Thu 3 是独立日，不是假期空窗</td>
+<td><strong>覆盖达标</strong></td>
+</tr>
+<tr>
+<td>发现延迟</td>
+<td>≤24h（周末 ≤72h）</td>
+<td>Mon 约 <strong>101h</strong>（感恩节推迟名单 09:00 出，周五下午才评完）；Tue 约 <strong>78h</strong>；Wed 约 <strong>54h</strong>；Thu 约 <strong>30h</strong>；Fri 约 <strong>6h</strong>。仅周五达标</td>
+<td><strong>不达标</strong>（连续第三周：中间几天没跑取数，周五一次补齐）</td>
+</tr>
+<tr>
+<td>外部召回</td>
+<td>≥95%（Henry 点名 + 队友范围内候选；发布页有 ID+评级才算覆盖）</td>
+<td>文献 11-30 晨间转发 HandsOnWorld / VSR 已在 <a href="../daily/2026-11-30.html">11-30</a> 有 ID+评级。文献 12-04 点名 14 条 + fewstep 桶 39 条：除 Skip Now 漏挂、桶内 4 条未进 <code>ratings_final</code> 外，其余当日已有评级；这 5 条及 SparkStreamer / Taomate-F1 错档由本周报闭合。RL 11-30 之后无新的少步转发落盘（11-27 的 10 条上周已覆盖；今日只把 DiffusionPOND 当奖励旁注，我方已评）</td>
+<td>转发口径达标；<strong>机制真漏 0</strong></td>
+</tr>
+<tr>
+<td>金标筛召回</td>
+<td>100%，且排进前 30</td>
+<td>本周无新必读。新值得读 <strong>15/15 命中</strong>。13/15 在当日 hits 前 30；<strong>2 篇掉出前 30</strong>：PrefixOPD <strong>65/177</strong>（Tue）、Mixtillation <strong>37/85</strong>（Thu）。筛子 v2.2 未改；全读保住，与 11-20 的 PMD 排 64/86 是同一类风险</td>
+<td><strong>命中 100%；前 30 不达标</strong>（靠全读）</td>
+</tr>
+<tr>
+<td>复评上调次数</td>
+<td>持续 &gt;0 则初评偏保守</td>
+<td><strong>SparkStreamer</strong> OUT→值得看·可用配方；<strong>Taomate-F1</strong> OUT→值得看·可用配方。Skip Now 是漏挂补评到外围，<strong>不计上调</strong>。Elastic / Mutual 是首次正式挂档，<strong>不计上调</strong>。CSF 表补核后仍不升必读，<strong>不是下调</strong></td>
+<td><strong>上调 2</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="漏检清单含损失阶段">漏检清单（含损失阶段）</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>论文</th>
+<th>发现日</th>
+<th>损失阶段</th>
+<th>最终</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mon–Fri 官方名单（含 CSF、AnyFlow 2.0、GOCS 及其余值得读）</td>
+<td>见上</td>
+<td>12-04 13:51 才评完（L2P 除外，11-30 晨间 F3 已评）</td>
+<td><strong>例行中断</strong>：11-30 官方名单当时 pending，12-01–12-03 无日报，12-04 09:12 晨报失败。不是筛子没抓住。周五补扫一次清完</td>
+<td>范围内主线未见漏评，但是发现延迟事故（连续第三周）</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.39838">2611.39838</a></td>
+<td>PrefixOPD</td>
+<td>12-01 名单，12-04 评</td>
+<td><strong>粗筛排序</strong>：Tue hits 排第 65/177，若截前 30 会漏；全读命中保住</td>
+<td>值得读</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.03511">2612.03511</a></td>
+<td>Mixtillation</td>
+<td>12-03 名单，12-04 评</td>
+<td><strong>粗筛排序</strong>：Thu hits 排第 37/85，若截前 30 会漏；全读命中保住</td>
+<td>值得读</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.02624">2612.02624</a></td>
+<td>Skip Now, Correct Later</td>
+<td>12-03/12-04 全量名单</td>
+<td><strong>粗筛漏挂</strong>：未进 v2.2 hits，也未进 <code>ratings_final</code>；文献主评转发后补评。最终只到外围，不记机制真漏</td>
+<td>外围·缓存</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.04263">2612.04263</a> / <a href="https://arxiv.org/abs/2611.38003">2611.38003</a></td>
+<td>SparkStreamer / Taomate-F1</td>
+<td>12-04 已命中</td>
+<td><strong>摘要错档</strong>（挂 OUT·域外）。转发或周报复核后升值得看。不到值得读，不记机制真漏</td>
+<td>值得看·可用配方</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.06033">2612.06033</a> / <a href="https://arxiv.org/abs/2611.36966">2611.36966</a> / <a href="https://arxiv.org/abs/2612.01025">2612.01025</a> / <a href="https://arxiv.org/abs/2604.12103">2604.12103</a></td>
+<td>图域 PDM / MLLM readout / DriftSpread 理论 / 动力系统 DMD</td>
+<td>文献 fewstep 桶</td>
+<td><strong>漏挂</strong>：未进 <code>ratings_final</code>。四篇均 <strong>OUT·域外或 OUT·VLM</strong>（图机器学习、VLM、七维高斯理论、dynamic mode decomposition），本周报补 ID+评级</td>
+<td>OUT</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.35011">2611.35011</a></td>
+<td>Straightened Transformer</td>
+<td>11-30 F3 标题扫描</td>
+<td>正则未打到，标题扫描补评，已在 11-30 发布页</td>
+<td>值得看·旁注</td>
+</tr>
+<tr>
+<td>—</td>
+<td>本周队友范围内少步主线真漏</td>
+<td>—</td>
+<td>—</td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>ReplanFlow / Drift-Gated TTUR / DeForcing</td>
+<td>观察名单孪生</td>
+<td>本周五 API 检索</td>
+<td>仍无对应 arXiv 孪生（0 条）。<a href="https://arxiv.org/abs/2606.24084">2606.24084</a> 仍不是 Drift Forcing 孪生</td>
+<td>维持仅OR；继续每周一搜</td>
+</tr>
+</tbody>
+</table></div>
+<p>教训：这是连续第三周「中间几天没跑取数，周五一次补齐」。11-30 晨报还做了正确的 F3 预览（L2P 被保住），但完整周一名单和 Tue–Thu 仍然拖到周五。额度或晨报失败时，必须在恢复的当天补名单，不得默认「周五再一起做」。另外，「命中全读、不截前 30」本周不是可省的保险：PrefixOPD 和 Mixtillation 两篇值得读都在前 30 之外。错档两篇（SparkStreamer / Taomate-F1）说明补扫在额度压力下，对「系统文里有没有少步段」容易一刀切成 OUT，F5 转发是必要的第二闸门。</p>
+<p>OpenReview F10：文献侧 11-30 / 12-04 均无新的 <code>or_iclr27*.json</code> 转储（最近一份完整 dump 仍停在 11-04，上几周已对过）。文献本槽也写明组织追踪/OR 孪生未重跑。我方本周五对观察名单做了 arXiv API 检索：ReplanFlow、Drift-Gated TTUR、DeForcing 仍 0 条。本周无新仅OR摘要，无新仅OR必读。<span class="b b-meas">实测</span></p>
+<hr />
+</section><section class=""><h2 id="放不进框架的">放不进框架的</h2>
+<ul>
+<li><strong>SparkStreamer / Taomate-F1：</strong> 工程加速或 FL2VA 系统配方。前者蒸馏目标不新；后者任务增量为主，CB-GRPO 归 RL。挂配方，不进蒸馏主格。</li>
+<li><strong>Video-PiD / ARLIFT：</strong> 一步像素渲染器、训练免费分辨率外推。不改生成器蒸馏损失。</li>
+<li><strong>Collaborative Forcing / Policy Forcing / Echo-Forcing / ZenAttention / Skip Now：</strong> Draft 调度、KV 掩码、KV 生命周期、4bit 注意力、跳步后再积分。减的是墙钟或缓存，不是训练 NFE。</li>
+<li><strong>S-Finish：</strong> 发现「少步最后一次更新会抹细节」，用已有蒸馏学生做末步、不额外训练。挂发现。</li>
+<li><strong>Straightened Transformer：</strong> 改的是每步网络深度，不是去噪步数。</li>
+<li>大量 OUT：LLM-OPD、VLM、数据蒸馏、机器人/驾驶、医学，以及文献桶里补挂的四篇域外，见 12-04 F8。</li>
+</ul>
+<p>发现类（PrefixOPD 的「OPD 何时有效」、S-Finish 的末步抹细节）已挂回对应格，不进本节。</p>
+<hr />
+</section><section class=""><h2 id="下周要先跑的对照便宜">下周要先跑的对照（便宜）</h2>
+<ol>
+<li><strong>HorizonFlow（上周可跑，仍建议开、不写成已开）：</strong> Wan2.1-1.3B，同样 600 次迭代、同一批数据，只比 Plain DMD vs DMD+CE+SC。报 VBench Total 是否复现约 85.6，以及周期 4 高 E 打嗝是否明显下降。不要拿官方 Self-Forcing 的大预算当对照。</li>
+<li><strong>Hindsight Forcing（上周可跑，仍建议开）：</strong> 放在已有 CF / SF 旁边，同样 1.3B 学生、14B 教师、4 步、150 次生成器更新。报 Total 是否超过 85，以及 Dynamic 在 writer-only / detach / 接上历史去噪梯度三行上的差。不取代 History 票。</li>
+<li><strong>eDMD / TRD / History / VA-TDM / Flex-6：</strong> 维持。HorizonFlow / Hindsight 先在纯视频 1.3B 上跑，不自动并进 AV 集。</li>
+<li><strong>盯码（本周优先）：</strong> CSF、AnyFlow 2.0、GOCS。成功标准是核心 loss 整链能对上，再单独决定对照票。其次 TSD、Native AR、DaRo、Mutual Forcing、L2P-DMD、Mixtillation、PrefixOPD，以及上周已列的 PMD、FlowMap-OPD、MovieRoll、Reference Forcing、ReDiverse、BlockAlign、Isthmus、TraF、AGAVE、Speculative、Mass Forcing、AR-FlowMap、PP-CFG、DA-DMD、14033、EbbFlow、CrossDistill。</li>
+<li><strong>仓已齐、先不进当前底座票：</strong> DDMD-V（离散 token）、RISE-DMD（奖励 DMD，与 RL 交叉）。</li>
+<li><strong>观察名单孪生：</strong> ReplanFlow、Drift-Gated TTUR、DeForcing 继续按标题搜 arXiv（本周五仍 0 条）。</li>
+<li><strong>阅读债：</strong> ViRDM、APT2、Causal-rCM、PDD、PDMD <a href="https://arxiv.org/abs/2609.35768">2609.35768</a>（仍未清）。</li>
+<li><strong>流程：</strong> 连续三周都把周一到周四拖到周五才清，不能再当成偶发。晨报或补扫失败时，必须在额度恢复的当天补名单。补扫在压力下不要把「标题不像少步方法、但正文有蒸馏段」的系统文直接打成 OUT；F5 转发必须在周报前再对一次差集。「命中全读、不截前 30」必须保留。</li>
+</ol>
+<hr />
+</section><section class=""><h2 id="本周日报链接">本周日报链接</h2>
+<ul>
+<li><a href="../daily/2026-11-30.html">2026-11-30</a> — Mon 列表当时 pending；F3 预览新值得读 L2P-DMD；HandsOnWorld 代码放出，维持值得看·可用配方</li>
+<li><a href="../daily/2026-12-04.html">2026-12-04</a> — Mon 30–Fri 4 官方名单一次清完；<strong>无新必读·先跑</strong>；<strong>新值得读 ×14</strong>（含 Mutual / Elastic 补挂）；L2P 维持。本周报另折入 SparkStreamer / Taomate-F1 纠档与 Skip Now 补评</li>
+</ul>
+<p>相关：<code>method.md</code> v1.4；<code>batches.md</code>；<code>lineage.md</code>；gather <code>_gather-2026-12-04/</code>。
+LIVE：https://thughy.github.io/fewstep-daily/weekly/2026-12-04.html</p></section>
+<div class="foot">由 build.py 从 Markdown 源生成（仅呈现转换，内容未改）· 2026-12-04 17:19 (UTC+8)</div></main></div>
+<script>
+(function(){
+ // 详情卡片全部展开/收起
+ document.querySelectorAll('[data-act]').forEach(function(b){b.addEventListener('click',function(){
+   var o=b.getAttribute('data-act')==='open';document.querySelectorAll('details.card').forEach(function(d){d.open=o;});});});
+ // 点击目录中位于折叠卡片内的锚点时自动展开
+ function openFor(id){var el=document.getElementById(id);if(!el)return;var d=el.closest('details');if(d)d.open=true;}
+ if(location.hash)openFor(decodeURIComponent(location.hash.slice(1)));
+ window.addEventListener('hashchange',function(){openFor(decodeURIComponent(location.hash.slice(1)));});
+ // 目录高亮
+ var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+ var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+ function hl(){var y=window.scrollY+80,k=-1;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top+window.scrollY<=y&&h.offsetParent!==null)k=i;});
+   links.forEach(function(a,i){a.classList.toggle('on',i===k);});}
+ window.addEventListener('scroll',hl,{passive:true});hl();
+})();
+</script><script>if(document.querySelector('code.language-mermaid')){var s=document.createElement('script');
+s.src='https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js';s.onload=function(){document.querySelectorAll('code.language-mermaid').forEach(function(c){var d=document.createElement('div');d.className='mermaid';d.textContent=c.textContent;c.parentNode.replaceWith(d);});mermaid.initialize({startOnLoad:false});mermaid.run();};document.head.appendChild(s);}</script></body></html>
